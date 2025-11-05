@@ -14,6 +14,7 @@
     Key Links (Most Important Section):
 
         Link to the Kanban Board 
+        https://portfolio-architect.atlassian.net/jira/software/c/projects/PAV2/boards/3?issueType=10012
 
         Link to the orchestrator GitHub repo 
         https://github.com/Portfolio-Architect/portfolio-architect-orchestrator
@@ -25,5 +26,8 @@
         https://github.com/Portfolio-Architect/portfolio-architect-infra
 
         Link to the "Ways of Working" page 
+        https://github.com/Portfolio-Architect/portfolio-architect-infra/wiki/Ways-of-Working
 
         Link to the "API Contract" page
+        https://github.com/Portfolio-Architect/portfolio-architect-infra/wiki/API-Contract
+
